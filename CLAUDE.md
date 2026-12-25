@@ -1,0 +1,3 @@
+# Claude Code — Good.Sort.Content
+
+Content authoring, not app implementation. Read AGENTS.md, README.md, docs/FORMATS.md, docs/GENERATION.md, docs/PUBLISHING.md, and the actual schemas and current catalog. Pin app and Good.Games references at task start. Generate or curate only requested new family-friendly content; preserve immutable IDs and hashes. Use the deterministic Python generator and verified solution witnesses, inspect actual previews, run both validation commands, then commit/PR per AGENTS and the owner's explicit instructions. Do not edit Good.Sort to update its content pin unless separately assigned; report exact content commit and catalog hash for adoption.
